@@ -1,0 +1,3 @@
+1. Cursor pagination is better when working with large amounts of data.
+2. It works well when new records are frequently added or deleted.
+3. It is more efficient than offset pagination for fetching data from large datasets.
